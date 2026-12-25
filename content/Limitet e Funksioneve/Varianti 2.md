@@ -1,0 +1,9 @@
+# Varianti 2
+
+Numërues linear me faktor të përbashkët, emërues kuadratik (faktorizim i trinomit / diferencës).
+
+$$
+\lim_{x \to 3} \frac{2x - 6}{x^2 - 7x + 12}
+$$
+
+_Burimi: imazhi i provimit "Matematika për Ekonomistë", detyra 3._
