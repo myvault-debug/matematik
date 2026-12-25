@@ -1,6 +1,6 @@
 # Varianti 2
 
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Numërues linear me faktor të përbashkët, emërues kuadratik (faktorizim i trinomit / diferencës).
 
@@ -9,3 +9,5 @@ $$
 $$
 
 _Burimi: imazhi i provimit "Matematika për Ekonomistë", detyra 3._
+
+**Zgjidhja hap pas hapi:** [[Shpjegime/Zgjidhje - Limitet e Funksioneve (3 problema, faktorizim)|Zgjidhje — 3 problema (faktorizim)]]

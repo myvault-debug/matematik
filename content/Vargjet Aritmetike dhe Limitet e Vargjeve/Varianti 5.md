@@ -1,6 +1,6 @@
 # Varianti 5
 
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Të gjendet vargu aritmetik nëse $3a_2 + a_4 = 20$ dhe $a_5 - 3a_3 = -12$
 

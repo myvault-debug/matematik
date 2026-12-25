@@ -1,4 +1,4 @@
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Këtu janë të gjitha detyrat e tipit **Funksionet e Përbëra dhe Invertimi i Thjeshtë** (gjetja e funksionit të përbërë $(g \circ f)(x)$ dhe e funksionit invers $f^{-1}(x)$), të ndara sipas varianteve:
 

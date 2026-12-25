@@ -23,7 +23,5 @@
 
 
 
-| Term            | Position | What It Means                  |
-| --------------- | -------- | ------------------------------ |
-| **Numerator**   | Top      | Parts selected or counted      |
-| **Denominator** | Bottom   | Total equal parts in the whole |
+
+

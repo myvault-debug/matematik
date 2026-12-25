@@ -1,4 +1,4 @@
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Këtu janë të gjitha detyrat e tipit **Përqindjet dhe Financat** (probleme me rritje/zvogëlim përqindjeje, inflacion, interesa), të ndara sipas varianteve:
 

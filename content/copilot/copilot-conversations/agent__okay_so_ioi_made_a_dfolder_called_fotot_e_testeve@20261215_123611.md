@@ -18,7 +18,7 @@ usage: '{"usedTokens":78276,"contextWindow":200000,"updatedAt":1797334823752}'
 
 The numbered files weren't stray junk. They were the actual image files, and `imgs.md` only contains [[links]] to them (`![[6.jpeg]]` etc.) — in Obsidian, pasting an image always saves the picture as its own file. The reason they piled up in the vault root is that Obsidian's default attachment location is the vault folder. Deleting them would have left `imgs.md` showing broken embeds with no pictures at all.
 
-So instead of deleting them, I moved all 11 images into `Foto te testeve/`, next to [[imgs|imgs.md]]. The embeds still work (vault-wide links resolve by filename), and the root is clean. If you want them moved somewhere else (e.g. an `attachments` subfolder), say so.
+So instead of deleting them, I moved all 11 images into `Foto te testeve/`, next to [[fotot|imgs.md]]. The embeds still work (vault-wide links resolve by filename), and the root is clean. If you want them moved somewhere else (e.g. an `attachments` subfolder), say so.
 
 To stop this happening next time: Settings → Files and links → Default location for new attachments → either "In the folder specified below" or "Same folder as current file".
 
@@ -32,7 +32,7 @@ If you really do want the images deleted (pictures gone, embeds left as plain li
 
 **ai**: Done. `imgs.md` now contains all 11 pictures inside the note itself, in the same order as before, and the numbered files are gone.
 
-How it works: Obsidian notes can't hold image files directly, so each picture is embedded as a base64 data URI inside a single `<img src="data:image/jpeg;base64,...">` tag per image. The folder now holds only [[imgs|imgs.md]].
+How it works: Obsidian notes can't hold image files directly, so each picture is embedded as a base64 data URI inside a single `<img src="data:image/jpeg;base64,...">` tag per image. The folder now holds only [[fotot|imgs.md]].
 
 Things to know:
 - The note is now about 2 MB (the 11 base64 blocks), so it may take a moment to scroll/render, especially the two ~0.5–0.6 MB photos (10 and 11).
@@ -51,7 +51,7 @@ So I did the reverse of the last step:
 - `imgs.md` is back to small, readable text with normal embeds like `![[attachments/6.jpeg]]`, same order as before.
 - I decoded the 11 images back out of the data URIs into `Foto te testeve/attachments/`.
 
-To keep the folder uncluttered, the pictures live in that `attachments` subfolder, so `Foto te testeve` shows just [[imgs|imgs.md]] and one folder. Click any image in the note and you'll get the zoom popup again.
+To keep the folder uncluttered, the pictures live in that `attachments` subfolder, so `Foto te testeve` shows just [[fotot|imgs.md]] and one folder. Click any image in the note and you'll get the zoom popup again.
 
 Note: Obsidian can't zoom images that don't exist as separate files, so these image files do need to stay somewhere. If you'd rather they sit directly in `Foto te testeve` without the subfolder, I can move them and update the links.
 <!-- copilot-message {"tools":["$dir = \"Foto te testeve\" $md = Join-Path $dir \"imgs.md\" $att = Join-Path $dir \"attachments\" New-Item -ItemType Directory -Path $att -Force | Out-Null $t = [IO.File]::ReadAllText($md) $ms = [regex]::Matches($t, 'data:image/jpeg;base64,([A-Za-z0-9+/=]+)') \"found: \" + $ms.Count $names = @(\"6.jpeg\",\"7.jpeg\",\"8.jpeg\",\"9.jpeg\",\"10.jpg\",\"11.jpg\",\"1.jpeg\",\"2.jpeg\",\"3.jpeg\",\"4.jpeg\",\"5.jpeg\") $embeds = @() for ($i=0; $i -lt $ms.Count; $i++) { $n = $names[$i] [IO.File]::WriteAllBytes((Join-Path $att $n), [Convert]::FromBase64String($ms[$i].Groups[1].Value)) $embeds += '![[attachments/' + $n + ']]' } $content = ($embeds -join \"`n`n\") + \"`n\" [IO.File]::WriteAllText($md, $content, (New-Object System.Text.UTF8Encoding($false))) Get-Content -LiteralPath $md Get-ChildItem -LiteralPath $att | Select-Object Name,Length (execute)"]} -->

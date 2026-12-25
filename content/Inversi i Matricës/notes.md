@@ -1,4 +1,4 @@
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Këtu janë të gjitha detyrat e tipit **Inversi i Matricës** (gjetja e matricës inverse $A^{-1}$ për një matricë $3 \times 3$), të ndara sipas varianteve:
 

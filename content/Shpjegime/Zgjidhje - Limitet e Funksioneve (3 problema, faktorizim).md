@@ -229,4 +229,4 @@ QUICK CHECKLIST BEFORE FINAL ANSWER
 
 ---
 
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]

@@ -1,4 +1,4 @@
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Këtu janë të gjitha detyrat e tipit **Grafikët** (skicimi i drejtëzave, parabolave dhe vlerave absolute), të ndara sipas varianteve:
 

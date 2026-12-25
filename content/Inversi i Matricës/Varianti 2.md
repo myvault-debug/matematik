@@ -1,6 +1,6 @@
 # Varianti 2
 
-> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+> [!info] Lista e plotë e detyrave: [[Renditja e detyrave|Renditja e detyrave]]
 
 Gjetja e matricës inverse $A^{-1}$ për një matricë $3 \times 3$.
 
