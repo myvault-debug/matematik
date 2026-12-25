@@ -1,5 +1,7 @@
 # Varianti 4
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Të gjendet vargu aritmetik nëse $3a_3 - 4a_2 = 2$ dhe $a_5 + 2a_2 = 12$
 
 Të njehsohet limiti:

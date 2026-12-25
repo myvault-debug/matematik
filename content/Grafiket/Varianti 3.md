@@ -1,4 +1,6 @@
-      # Varianti 3
+# Varianti 3
+
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
 
 Skicimi i dy drejtëzave dhe një parabole.
 
@@ -15,3 +17,4 @@ y = x^2 + x + 2.
 $$
 
 _Burimi: 31 Janar 2025 — Gr.A, detyra 3._
+  

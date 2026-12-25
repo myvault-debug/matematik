@@ -1,5 +1,7 @@
 # Varianti 5
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Numërues kuadratik, emërues kuadratik — emërues diferencë katrorësh.
 
 $$

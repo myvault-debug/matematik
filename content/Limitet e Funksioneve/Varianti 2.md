@@ -1,5 +1,7 @@
 # Varianti 2
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Numërues linear me faktor të përbashkët, emërues kuadratik (faktorizim i trinomit / diferencës).
 
 $$

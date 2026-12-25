@@ -1,3 +1,5 @@
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 ### Gjetja e $a_1$ dhe $d$ (Sistemet e ekuacioneve)
 
 - **Mos harro të shumëzosh $a_1$ me koeficientin e tij:** Kur gjete $a_1 = 3$ dhe kishe $2a_1 + 5d = 31$, duhet të zëvendësosh $2 \cdot 3 = 6$ (jo $2$) dhe pastaj $31 - 6 = 25$.

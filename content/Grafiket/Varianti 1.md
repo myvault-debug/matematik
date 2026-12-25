@@ -1,5 +1,7 @@
 # Varianti 1
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Skicimi i dy drejtëzave dhe një parabole.
 
 Skico drejtëzat

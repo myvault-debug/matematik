@@ -226,3 +226,7 @@ QUICK CHECKLIST BEFORE FINAL ANSWER
 - After canceling, did I substitute into the simplified expression?
 - Did I keep all coefficients like 2 or 3?
 - Are signs correct?
+
+---
+
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]

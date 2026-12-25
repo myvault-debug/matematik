@@ -1,5 +1,7 @@
 # Varianti 1
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Të gjendet vargu aritmetik nëse $3a_2 - a_4 = -2$ dhe $a_3 + a_4 = 19$
 
 Të njehsohet limiti:

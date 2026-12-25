@@ -1,3 +1,5 @@
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Këtu janë të gjitha detyrat e tipit **Limitet e Funksioneve ($\lim_{x \to a} f(x)$ — zëvendësime, faktorizime, thjeshtime ose racionalizime)** që shfaqen në imazhet e provimeve dhe në historikun e shënimeve, të ndara sipas variacioneve:
 
   

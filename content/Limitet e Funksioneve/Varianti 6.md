@@ -1,5 +1,7 @@
 # Varianti 6
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Numërues kubik, emërues kuadratik (diferencë kubesh + trinom kuadratik).
 
 $$

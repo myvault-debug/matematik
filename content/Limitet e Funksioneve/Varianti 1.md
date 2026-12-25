@@ -1,5 +1,7 @@
 # Varianti 1
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Diferencë rrënjësh kubike mbi shprehje lineare (racionalizim / formulë për kubin).
 
 $$

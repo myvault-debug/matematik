@@ -1,5 +1,7 @@
 # Varianti 4
 
+> [!info] Lista e plotë e detyrave: [[ME shum/Renditja e detyrave|Renditja e detyrave]]
+
 Skicimi i vlerës absolute të një parabole.
 
 Skico funksionin
