@@ -12,4 +12,4 @@ $$
 
 _Burimi: Grupi N3, detyra 5a._
 
-**Zgjidhja e plotë:** [[Shpjegime/Zgjidhje - Vlera absolute e paraboles (y = abs(x^2 - 6x + 8))|Vlera absolute e parabolës — zgjidhja]]
+**Zgjidhja e plotë:** [[91 Shpjegime/Zgjidhje - Vlera absolute e paraboles (y = abs(x^2 - 6x + 8))|Vlera absolute e parabolës — zgjidhja]]

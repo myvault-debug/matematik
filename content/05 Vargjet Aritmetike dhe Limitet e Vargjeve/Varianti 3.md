@@ -14,4 +14,4 @@ a4=a1+3d
 
 
 
-**Zgjidhja e plotë:** [[Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 3|Zgjidhje - Vargjet Aritmetike, Varianti 3]]
+**Zgjidhja e plotë:** [[91 Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 3|Zgjidhje - Vargjet Aritmetike, Varianti 3]]

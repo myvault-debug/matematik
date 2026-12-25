@@ -10,4 +10,4 @@ $$\lim_{n \to \infty} \frac{2a_n - 1}{\sqrt{8n^3 - 2n^2 - 1}}$$
 
 
 
-**Zgjidhja e plotë:** [[Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 4|Zgjidhje - Vargjet Aritmetike, Varianti 4]]
+**Zgjidhja e plotë:** [[91 Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 4|Zgjidhje - Vargjet Aritmetike, Varianti 4]]

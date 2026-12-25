@@ -10,4 +10,4 @@ $$
 
 _Burimi: imazhi i provimit "Matematika për Ekonomistë", detyra 3._
 
-**Zgjidhja hap pas hapi:** [[Shpjegime/Zgjidhje - Limitet e Funksioneve (3 problema, faktorizim)|Zgjidhje — 3 problema (faktorizim)]]
+**Zgjidhja hap pas hapi:** [[91 Shpjegime/Zgjidhje - Limitet e Funksioneve (3 problema, faktorizim)|Zgjidhje — 3 problema (faktorizim)]]

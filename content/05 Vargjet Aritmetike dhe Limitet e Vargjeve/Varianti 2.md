@@ -11,4 +11,4 @@ $$\lim_{n \to \infty} \frac{3a_n - 1}{\sqrt{5n^2 + 2n + 1}}$$
   
 
 
-**Zgjidhja e plotë:** [[Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 2|Zgjidhje - Vargjet Aritmetike, Varianti 2]]
+**Zgjidhja e plotë:** [[91 Shpjegime/Zgjidhje - Vargjet Aritmetike, Varianti 2|Zgjidhje - Vargjet Aritmetike, Varianti 2]]

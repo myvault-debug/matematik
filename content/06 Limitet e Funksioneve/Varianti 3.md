@@ -4,7 +4,7 @@
 
 Numërues linear, emërues kuadratik (diferencë katrorësh me faktor të përbashkët).
 
-**Shpjegim i plotë:** [[Shpjegime/Shpjegim - Faktorizimi i polinomeve (binom vs trinom)|Faktorizimi i polinomeve — binom vs trinom]]
+**Shpjegim i plotë:** [[91 Shpjegime/Shpjegim - Faktorizimi i polinomeve (binom vs trinom)|Faktorizimi i polinomeve — binom vs trinom]]
 
 $$
 \lim_{x \to 3} \frac{x - 3}{2x^2 - 18}

@@ -10,4 +10,4 @@ $$
 
 _Burimi: imazhi i provimit "Grupi N3", detyra 3b._
 
-**Shpjegim i plotë:** [[Shpjegime/Shpjegim - Rrenja kubike (kuptimi dhe rregullat)|Shpjegim — Rrënja kubike]]
+**Shpjegim i plotë:** [[91 Shpjegime/Shpjegim - Rrenja kubike (kuptimi dhe rregullat)|Shpjegim — Rrënja kubike]]
